@@ -1,19 +1,19 @@
 {
   "breadth": {
-    "above200": 29.3,
-    "above50": 32.6,
-    "aboveDate": "2026-12-22",
-    "date": "2026-12-22",
-    "nasAdv": 1148,
-    "nasDec": 1939,
-    "newHighs": 51,
-    "newLows": 205,
-    "nyseAdv": 985,
-    "nyseDec": 821,
-    "source": "InsiderFinance 상장 보통주·ADR 마감 집계 (5,241종목) · 12/22 마감"
+    "above200": 29.2,
+    "above50": 33.1,
+    "aboveDate": "2026-12-23",
+    "date": "2026-12-23",
+    "nasAdv": 1611,
+    "nasDec": 1459,
+    "newHighs": 44,
+    "newLows": 176,
+    "nyseAdv": 1226,
+    "nyseDec": 590,
+    "source": "InsiderFinance 상장 보통주·ADR 마감 집계 (5,238종목) · 12/23 마감"
   },
   "fearGreed": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "history": [
       [
         "2026-11-13",
@@ -125,30 +125,34 @@
       ],
       [
         "2026-12-22",
-        44
+        49
+      ],
+      [
+        "2026-12-23",
+        49
       ]
     ],
-    "month": 18,
-    "prev": 40,
-    "score": 44,
+    "month": 14,
+    "prev": 44,
+    "score": 49,
     "source": "CNN Fear & Greed · 일별 마감값",
-    "week": 24
+    "week": 28
   },
   "hyOas": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "source": "FRED · ICE BofA 하이일드 OAS (하루 지연 발표)",
-    "value": 3.57
+    "value": 3.58
   },
   "putCall": {
-    "avg5": 0.83,
-    "date": "2026-12-22",
-    "equity": 0.72,
-    "index": 1.05,
+    "avg5": 0.76,
+    "date": "2026-12-23",
+    "equity": 0.61,
+    "index": 0.74,
     "prevEquity": 0.57,
-    "prevTotal": 0.76,
+    "prevTotal": 0.89,
     "source": "Cboe 당일 마감 누적 · 확정 일별 통계는 익일 발표",
-    "total": 0.88
+    "total": 0.67
   },
-  "updatedAt": "2026-12-22T17:16:08-05:00",
+  "updatedAt": "2026-12-23T17:14:43-05:00",
   "version": 1
 }
